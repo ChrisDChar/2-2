@@ -1,0 +1,49 @@
+.brands {
+  background-color: var(--third-color);
+  padding: 135 0;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.brands__container {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  margin-top: 73px;
+}
+
+.brand__box {
+  width: 354px;
+  height: 239px;
+  background-color: var(--fourth-color);
+  border-radius: 22px;
+  display: flex;
+  align-items: center;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+.brand__text{
+  margin-left: 26px;
+}
+
+.brand__text h2{
+  margin-bottom: 9px;
+}
+
+.brand__text p{
+  color: var(--secondary-color);
+}
+
+.brand__image{
+  margin-left: 41px;
+}
+
+.brand__image{
+  transition: transform 0.5s;
+}
+
+.brand__image:hover{
+  transform: scale(1.3);
+}

@@ -1,0 +1,81 @@
+.About__Us {
+    background-color: var(--third-color);
+    padding: 80px 0;
+    align-items: center;
+    text-align: center;
+}
+
+.About__Us__container {
+    width: 1100px;
+    margin: 0 auto;
+}
+
+.About__Us__text {
+    text-align: left;
+    margin-left: 15px;
+}
+
+.About__Us__subtitle {
+    color: #3858D6;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 100%;
+    margin-bottom: 15px;
+}
+
+.About__Us__title {
+    color: var(--primary-color);
+    font-weight: 700;
+    font-size: 36px;
+    line-height: 100%;
+    margin-bottom: 60px;
+}
+
+.About__Us__grid {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+}
+
+.About__Us__box {
+    width: 524px;
+    height: 239px;
+    background: var(--fourth-color);
+    border-radius: 22px;
+    display: flex;
+    align-items: center;
+    padding: 30px;
+    box-sizing: border-box;
+}
+
+.About__Us-img {
+    width: 162px;
+    height: 179px;
+    object-fit: cover;
+    border-radius: 15px;
+    margin-right: 30px;
+}
+
+.About__Us__text h3 {
+    color: var(--primary-color);
+    font-weight: 600;
+    margin-bottom: 10px;
+    font-size: 18px;
+}
+
+.About__Us__text p {
+    color: var(--secondary_color);
+    font-size: 14px;
+    margin-bottom: 12px;
+    line-height: 1.4;
+}
+
+.About__Us__text .stars {
+    display: flex;
+    gap: 4px;
+}
+
+.About__Us__text .stars img {
+    width: 15px;
+    height: 15px;
+}

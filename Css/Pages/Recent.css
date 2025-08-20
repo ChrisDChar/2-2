@@ -1,0 +1,138 @@
+.recent-products {
+  background: var(--third-color);
+  padding-top: 80px;
+}
+
+.recent__container {
+  width: 1100px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.recent__subtitle {
+  color: #3858D6;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 100%;
+  margin-bottom: 20px;
+}
+
+.recent__title {
+  color: #1E1D1D;
+  font-weight: 700;
+  font-size: 36px;
+  line-height: 100%;
+  margin-bottom: 80px;
+}
+
+.products-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 49px;
+}
+
+
+.product-card {
+  width: 334px;
+  height: 337px;
+  margin-bottom: 167px;
+  background: var(--fourth-color);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px;
+  box-sizing: border-box;
+  position: relative;
+}
+
+.product-img {
+  width: 250px;
+  height: 280px;
+  object-fit: contain;
+  display: block;
+  margin: 0 auto;
+  transition: transform 0.5s;
+}
+
+.product-img:hover{
+  transform: scale(1.05);
+}
+
+.product-info {
+  text-align: center;
+  height: 167px;
+}
+
+.product-info h3 {
+  color: var(--primary-color);
+  margin-bottom: 10px;
+}
+
+.product-info .stars {
+  display: flex;
+  justify-content: center;
+  margin-top: 32px;
+  gap: 4px;
+  margin-bottom: 10px;
+}
+
+.product-info .stars img {
+  width: 15px;
+  height: 15px;
+}
+
+.product-info p {
+  width: 172px;
+  height: 25px;
+  left: 162px;
+  font-weight: 600;
+  color: var(--primary-color);
+  font-size: 24px;
+  line-height: 121%;
+  letter-spacing: 0%;
+}
+
+.product-info p del {
+  width: 160px;
+  height: 19px;
+  left: -1px;
+  color: var(--secondary-color);
+  margin-right: 6px;
+  opacity: 0.5;
+}
+
+.product-icons {
+  position: absolute;
+  top: 20px;
+  right: 40px;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.product-card:hover .product-icons {
+  opacity: 1;
+}
+
+.icon-bg {
+  position: absolute;
+  width: 32px;
+  height: 32px;
+}
+
+.icon-bg.red {
+  top: 40px;
+}
+
+.icon {
+  position: absolute;
+  width: 18px;
+  height: 18px;
+  top: 7px;
+  left: 7px;
+}
+
+.fav-icon {
+  top: 47px;
+}
